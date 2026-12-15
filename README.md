@@ -53,4 +53,4 @@ Original design and layout © 2025 Whale Tech (whaletech07), released under the
 [MIT License](https://git.nidus.me.uk/whaletech07/website/src/branch/main/LICENSE).
 The credit is also kept in the HTML comment, the `credit` meta tag and the page footer.
 
-Changes and single-file version © 2026 Reedman27, also under the MIT License.
+Changes and single-file version © 2026 Reedman27, also under the MIT License. See [LICENSE](LICENSE).
