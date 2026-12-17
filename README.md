@@ -15,8 +15,12 @@ A single page in my Sunset colours (purple to pink to orange, the same as my pro
 fedora pfp on a striped retro sun, an About section, project cards, and links to my blog, Git server, bot dashboard
 and socials.
 
-- `index.html`: the whole page, with its CSS inlined in one `<style>` block and no JavaScript
-- `pfp.png` and `favicon.png`: my profile picture, at 512 px and 64 px
+- `index.html`: the live site. **One self-contained file**: CSS inlined, no JavaScript, and the pfp and tab icon
+  built in as `data:` images, so nothing else needs to be served
+- `google-sites.html`: the same page made to paste into a Google Sites **Embed → Embed code** box: no sticky nav bar,
+  and every link opens in a new tab (`<base target="_blank">`), because a link can't take over the page from inside
+  the embed's frame
+- `site-reedman27.html`: the **old** page (the recoloured Whale Tech design), kept as it was before the redesign
 - Works on phones (one column under 820px wide) and turns its animations off when the device asks for reduced motion
 
 External resources loaded at runtime: Google Fonts (Outfit) and Font Awesome 6.7.2 from cdnjs.
@@ -33,7 +37,7 @@ There's no build step. Open the file in a browser, or serve it with any static w
 python3 -m http.server 8000
 ```
 
-Then go to `http://localhost:8000/`. The live copy is served by GitHub Pages from the `main` branch of the GitHub mirror.
+Then go to `http://localhost:8000/` (or `/site-reedman27.html` for the old page). The live copy is served by GitHub Pages from the `main` branch of the GitHub mirror.
 
 ## Development & AI Assistance
 
