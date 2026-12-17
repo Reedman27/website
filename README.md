@@ -2,6 +2,10 @@
 
 **My personal landing page, packed into one self-contained HTML file.**
 
+> Live at **https://reedman27.github.io/website/**. GitHub is where changes are made: the
+> [Forgejo copy](https://serverhat.tail973a97.ts.net:8443/Reedman27/website) is a mirror, so you can't commit or open
+> anything there. Use [the GitHub repo](https://github.com/Reedman27/website) instead.
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 ## About
@@ -9,7 +13,7 @@
 This site is based on the [Whale Tech website](https://git.nidus.me.uk/whaletech07/website)
 by **whaletech07** ([whalete.ch](https://whalete.ch/)). The upstream project spreads the site
 over several files (`index.html`, `style.css`, `script.js`, `assets/`, …). This version puts all of it into a
-single file, [`site-reedman27.html`](site-reedman27.html), and changes it:
+single file, [`index.html`](index.html), and changes it:
 
 - All CSS is inlined in one `<style>` block, so there's no separate stylesheet or script to serve
 - Blue colour theme (`.blue-theme`) instead of the original colours
@@ -26,8 +30,7 @@ There's no build step. Open the file in a browser, or serve it with any static w
 python3 -m http.server 8000
 ```
 
-Then go to `http://localhost:8000/site-reedman27.html`. To serve it as the default page,
-rename it to `index.html` or point your web server at it.
+Then go to `http://localhost:8000/`. The live copy is served by GitHub Pages from the `main` branch.
 
 ## Development & AI Assistance
 
