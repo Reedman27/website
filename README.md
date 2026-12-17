@@ -2,9 +2,10 @@
 
 **My personal landing page, packed into one self-contained HTML file.**
 
-> Live at **https://reedman27.github.io/website/**. GitHub is where changes are made: the
-> [Forgejo copy](https://serverhat.tail973a97.ts.net:8443/Reedman27/website) is a mirror, so you can't commit or open
-> anything there. Use [the GitHub repo](https://github.com/Reedman27/website) instead.
+> Live at **https://reedman27.github.io/website/**. This project's home is
+> [Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/website). The
+> [GitHub copy](https://github.com/Reedman27/website) is a push mirror that only serves the site through GitHub Pages:
+> changes made there are overwritten on the next sync.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
@@ -30,7 +31,7 @@ There's no build step. Open the file in a browser, or serve it with any static w
 python3 -m http.server 8000
 ```
 
-Then go to `http://localhost:8000/`. The live copy is served by GitHub Pages from the `main` branch.
+Then go to `http://localhost:8000/`. The live copy is served by GitHub Pages from the `main` branch of the GitHub mirror.
 
 ## Development & AI Assistance
 
