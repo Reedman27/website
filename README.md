@@ -20,6 +20,11 @@ and socials.
 - `google-sites.html`: the same page as **one self-contained file** (pfp and icon built in as `data:` images), made to paste into a Google Sites **Embed → Embed code** box: no sticky nav bar,
   and every link opens in a new tab (`<base target="_blank">`), because a link can't take over the page from inside
   the embed's frame
+- `google-sites-loader.html`: the **auto-updater** for Google Sites. Paste *this* into the Embed code box once: each
+  time the page opens it fetches the latest `google-sites.html` from GitHub Pages and shows it (GitHub Pages caches
+  for up to 10 minutes, so a change can take that long to appear). If the fetch fails it shows a link to the site
+- `tools/build-google-sites.py`: rebuilds `google-sites.html` from `index.html`. **Run it after every change to
+  `index.html`** and commit both, or the Google Sites copy falls behind
 - `site-reedman27.html`: the **old** page (the recoloured Whale Tech design), kept as it was before the redesign
 - Works on phones (one column under 820px wide) and turns its animations off when the device asks for reduced motion
 
