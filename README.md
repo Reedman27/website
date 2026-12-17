@@ -7,7 +7,7 @@
 > [GitHub copy](https://github.com/Reedman27/website) is a push mirror that only serves the site through GitHub Pages:
 > changes made there are overwritten on the next sync.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+![License: AGPL-3.0-or-later](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue.svg) ![Old page: MIT](https://img.shields.io/badge/old%20page-MIT-lightgrey.svg)
 
 ## About
 
@@ -64,5 +64,13 @@ Live and maintained as my personal page.
 
 ## License and credits
 
-© 2026 Reedman27, under the [MIT License](LICENSE). The licence also keeps Whale Tech's 2025 copyright notice,
-because earlier versions of the site in this repo's history are based on their design.
+© 2026 Reedman27. The site (`index.html`, `google-sites.html`, `pfp.png`, `favicon.png`, `tools/`) is under the
+**GNU Affero General Public License v3.0 or later** ([`LICENSE`](LICENSE)). If you run a changed copy where others
+can use it over a network, you have to offer them its source; the footer's "Source code" link does that here.
+
+The old page, [`site-reedman27.html`](site-reedman27.html), stays under the **MIT License** ([`LICENSE-MIT`](LICENSE-MIT)):
+it is based on the [Whale Tech website](https://git.nidus.me.uk/whaletech07/website) by **whaletech07**
+([whalete.ch](https://whalete.ch/)), © 2025 Whale Tech, which is MIT. Its credit is also kept in the page's HTML
+comment, `credit` meta tag and footer.
+
+Before 2026-12-17 the whole repository was MIT; copies taken before then keep that licence.

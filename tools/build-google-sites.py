@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Reedman27
 """Rebuild google-sites.html from index.html.
 
 google-sites.html is the same page as one self-contained file, for a Google Sites embed:
