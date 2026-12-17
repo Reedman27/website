@@ -15,9 +15,9 @@ A single page in my Sunset colours (purple to pink to orange, the same as my pro
 fedora pfp on a striped retro sun, an About section, project cards, and links to my blog, Git server, bot dashboard
 and socials.
 
-- `index.html`: the live site. **One self-contained file**: CSS inlined, no JavaScript, and the pfp and tab icon
-  built in as `data:` images, so nothing else needs to be served
-- `google-sites.html`: the same page made to paste into a Google Sites **Embed → Embed code** box: no sticky nav bar,
+- `index.html`: the live site, with its CSS inlined and no JavaScript
+- `pfp.png` and `favicon.png`: my profile picture, at 512 px and 64 px
+- `google-sites.html`: the same page as **one self-contained file** (pfp and icon built in as `data:` images), made to paste into a Google Sites **Embed → Embed code** box: no sticky nav bar,
   and every link opens in a new tab (`<base target="_blank">`), because a link can't take over the page from inside
   the embed's frame
 - `site-reedman27.html`: the **old** page (the recoloured Whale Tech design), kept as it was before the redesign
@@ -27,7 +27,7 @@ External resources loaded at runtime: Google Fonts (Outfit) and Font Awesome 6.7
 
 Until December 2026 the site was a recoloured single-file version of the
 [Whale Tech website](https://git.nidus.me.uk/whaletech07/website) by **whaletech07** ([whalete.ch](https://whalete.ch/)).
-That version is still in this repo's history; the current page is a new design.
+That page is kept as `site-reedman27.html`; the current page is a new design.
 
 ## Usage
 
