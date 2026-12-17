@@ -1,135 +1,141 @@
 <!DOCTYPE html>
-<!--
-  Credit: Based on the site by whaletech07 (https://whalete.ch/)
-  Original design and layout by whaletech07; colors changed.
--->
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reedman27</title>
-<meta name="description" content="Reedman27: Linux tinkering, self-hosting, a Discord bot, a blog and other projects." />
-<meta name="credit" content="Based on the site by whaletech07 - https://whalete.ch/" />
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;600&display=swap" rel="stylesheet">
+<meta name="description" content="Reedman27: Linux tinkering, self-hosting, a Discord bot, a blog and other projects.">
+<link rel="icon" href="favicon.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
 <style>
-* { margin: 0; padding: 0; box-sizing: border-box; }
-html, body { height: auto; }
-.blue-theme { background: radial-gradient(circle at left, #050a14, #0a2540); }
-.blue-theme .top-bar { background-color: rgba(10, 60, 110, 0.30); color: #ffffff; }
-a { color: #fff; }
-a:hover { color: #29b6f6; }
-a:visited { color: #fff; }
-li { padding-left: 0; text-align: left; margin-left: 0; }
-body { font-family: 'Roboto', sans-serif; display: flex; flex-direction: column; min-height: 100vh; }
-strong { font-weight: 600; }
-.top-bar { padding: 20px 40px; color: #4fc3f7; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(25, 25, 25, 0.25); border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; position: relative; }
-.top-bar img { height: 40px; margin-right: 15px; border-radius: 25%; }
-.top-bar h1 { font-size: 24px; }
-.top-icons { position: absolute; top: 16px; right: 16px; font-size: 20px; color: #fff; text-decoration: none; }
-.top-icons:hover { color: #29b6f6; }
-.welcome { text-align: center; margin-top: 40px; margin-bottom: 40px; }
-.welcome h2 { font-size: 28px; font-weight: 600; color: rgba(255, 255, 255, 0.9); }
-.content { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; padding: 0 40px 40px; max-width: 1200px; margin: 0 auto; }
-.section-card { flex: 0 1 calc(33.333% - 20px); max-width: 360px; background-color: rgba(41, 182, 246, 0.06); border: 1px solid rgba(79, 195, 247, 0.15); color: #eee; border-radius: 15px; text-align: center; backdrop-filter: blur(4px); box-shadow: 0 6px 12px rgba(0, 0, 0, 0.35); transition: transform 0.4s ease, opacity 0.4s ease; opacity: 0; transform: translateY(20px); width: 360px; min-height: 180px; padding: 20px; flex-shrink: 0; font-weight: 200; animation: fadeInEase 0.6s ease-in; }
-.section-card.fade-in { opacity: 1; transform: translateY(0) scale(1); }
-.section-card:hover { transform: translateY(-5px) scale(1.05); }
-.card-wide { flex: 0 0 100%; width: 100%; max-width: 640px; margin: 0 auto; min-height: 180px; }
-.button { display: inline-block; padding: 12px 24px; border-radius: 8px; background-color: rgba(255, 255, 255, 0.1); color: #fff; font-weight: 500; text-decoration: none; transition: background-color 0.3s ease, transform 0.2s ease; backdrop-filter: blur(2px); text-align: center; }
-.button:hover { background-color: #1e88e5; color: #fff; transform: scale(1.05); }
-.social-icons { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
-.social-icons li { display: flex; align-items: center; }
-.social-icons a { color: #fff !important; font-size: 28px; transition: color 0.3s ease; text-decoration: none; display: flex; align-items: center; justify-content: center; }
-.social-icons a:hover { color: #29b6f6 !important; }
-.button-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 18px; }
-.button-row .button { display: inline-flex; align-items: center; gap: 10px; min-width: 150px; justify-content: center; font-size: 18px; border: 1px solid rgba(79, 195, 247, 0.35); box-shadow: 0 0 14px rgba(41, 182, 246, 0.25); }
-.button-row .button:hover { box-shadow: 0 0 22px rgba(41, 182, 246, 0.6); }
+:root { --purple:#5b2a86; --pink:#d1495b; --orange:#ff8c42; --ink:#1a0b2e; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:'Outfit',system-ui,sans-serif; color:#fff; background:var(--ink); overflow-x:hidden; line-height:1.6; }
+a { color:inherit; }
 
-.site-credit { margin-top: auto; padding: 24px 16px; text-align: center; font-size: 14px; color: rgba(255,255,255,0.7); }
-.site-credit a { text-decoration: underline; }
+.sky { position:fixed; inset:0; z-index:-2; background:linear-gradient(160deg,#2a0f4a 0%,var(--purple) 30%,var(--pink) 65%,var(--orange) 100%); }
+.blob { position:fixed; z-index:-1; border-radius:50%; filter:blur(70px); opacity:.55; animation:drift 18s ease-in-out infinite alternate; }
+.b1 { width:420px; height:420px; background:#ff5fa2; top:-80px; left:-100px; }
+.b2 { width:520px; height:520px; background:#ffb347; bottom:-160px; right:-120px; animation-delay:-6s; }
+.b3 { width:300px; height:300px; background:#7b5cff; top:40%; left:55%; animation-delay:-12s; }
+@keyframes drift { to { transform:translate(60px,-40px) scale(1.15); } }
 
-@keyframes fadeInEase { 0% { opacity: 0; transform: translateY(20px); } 100% { opacity: 1; transform: translateY(0); } }
-@media (max-width: 760px) {
-  .top-bar { padding: 16px 20px; }
-  .welcome { margin: 26px 0; }
-  .welcome h2 { font-size: 24px; }
-  .content { gap: 20px; padding: 0 16px 28px; }
-  .section-card, .card-wide { flex: 1 1 100%; width: 100%; max-width: 480px; min-height: 0; }
-  .button-row .button { min-width: 130px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .section-card { animation: none; transition: none; }
-  .section-card:hover, .button:hover { transform: none; }
-}
+nav { position:sticky; top:0; z-index:10; display:flex; justify-content:space-between; align-items:center; padding:14px 6vw; backdrop-filter:blur(14px); background:rgba(26,11,46,.35); border-bottom:1px solid rgba(255,255,255,.12); }
+nav .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:1.2rem; text-decoration:none; }
+nav .brand img { width:36px; height:36px; border-radius:10px; object-fit:cover; }
+nav ul { list-style:none; display:flex; gap:22px; font-weight:600; }
+nav ul a { text-decoration:none; opacity:.85; }
+nav ul a:hover { opacity:1; }
+
+.hero { min-height:min(88vh,760px); display:grid; grid-template-columns:1.2fr .8fr; align-items:center; gap:40px; padding:60px 6vw; }
+.hero h1 { font-size:clamp(3rem,9vw,7rem); font-weight:800; line-height:.95; letter-spacing:-.03em; }
+.hero h1 span { background:linear-gradient(90deg,#fff 0%,#ffe1c4 60%,#ffd166 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.hero p { font-size:1.25rem; max-width:34ch; margin:22px 0 30px; opacity:.92; }
+.pill { display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border-radius:999px; background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.3); font-size:.85rem; font-weight:600; margin-bottom:18px; }
+.pill i { color:#7dffb3; }
+.btns { display:flex; flex-wrap:wrap; gap:14px; }
+.btn { display:inline-flex; align-items:center; gap:10px; padding:14px 26px; border-radius:14px; font-weight:600; text-decoration:none; transition:transform .2s, box-shadow .2s; }
+.btn.solid { background:#fff; color:var(--purple); box-shadow:0 10px 30px rgba(0,0,0,.25); }
+.btn.glass { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.35); }
+.btn:hover { transform:translateY(-3px); box-shadow:0 14px 34px rgba(0,0,0,.3); }
+
+.sun { position:relative; aspect-ratio:1; max-width:420px; width:100%; justify-self:center; }
+.sun .disc { position:absolute; inset:8%; border-radius:50%; background:linear-gradient(180deg,#ffd166,#ff7b54 55%,#d1495b); box-shadow:0 0 120px rgba(255,180,100,.6); overflow:hidden; }
+.sun .disc::after { content:""; position:absolute; inset:0; background:repeating-linear-gradient(180deg,transparent 0 22px,rgba(42,15,74,.85) 22px 30px); mask:linear-gradient(180deg,transparent 45%,#000 60%); -webkit-mask:linear-gradient(180deg,transparent 45%,#000 60%); }
+.sun img { position:absolute; width:46%; left:27%; top:20%; border-radius:22px; border:4px solid #fff; box-shadow:0 20px 40px rgba(0,0,0,.35); transform:rotate(-6deg); animation:bob 5s ease-in-out infinite; }
+@keyframes bob { 50% { transform:rotate(-2deg) translateY(-12px); } }
+
+section { padding:80px 6vw; }
+.label { text-transform:uppercase; letter-spacing:.2em; font-size:.8rem; font-weight:600; opacity:.8; }
+h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; margin:6px 0 30px; letter-spacing:-.02em; }
+
+.about { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+.stat { padding:24px; border-radius:20px; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2); backdrop-filter:blur(10px); }
+.stat i { font-size:1.6rem; margin-bottom:10px; color:#ffd166; }
+.stat h3 { font-size:1.1rem; }
+.stat p { opacity:.85; font-size:.95rem; }
+
+.projects { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:20px; }
+.card { position:relative; padding:26px; border-radius:22px; background:rgba(26,11,46,.45); border:1px solid rgba(255,255,255,.18); backdrop-filter:blur(12px); text-decoration:none; overflow:hidden; transition:transform .25s, border-color .25s; }
+.card::before { content:""; position:absolute; inset:0 0 auto; height:4px; background:linear-gradient(90deg,#7b5cff,#ff5fa2,#ffb347); }
+.card:hover { transform:translateY(-6px) rotate(-.4deg); border-color:rgba(255,255,255,.5); }
+.card .ico { width:48px; height:48px; border-radius:14px; display:grid; place-items:center; font-size:1.3rem; margin-bottom:14px; background:linear-gradient(135deg,#ff5fa2,#ffb347); }
+.card h3 { font-size:1.25rem; margin-bottom:6px; }
+.card p { opacity:.85; font-size:.95rem; }
+.tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; }
+.tags span { font-size:.75rem; font-weight:600; padding:3px 10px; border-radius:999px; background:rgba(255,255,255,.14); }
+
+.cta { text-align:center; border-radius:32px; margin:0 6vw 60px; padding:60px 6vw; background:rgba(26,11,46,.55); border:1px solid rgba(255,255,255,.2); backdrop-filter:blur(12px); }
+.social { display:flex; justify-content:center; gap:18px; margin-top:28px; }
+.social a { width:60px; height:60px; border-radius:18px; display:grid; place-items:center; font-size:1.5rem; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.25); transition:transform .2s, background .2s; }
+.social a:hover { transform:translateY(-4px) scale(1.08); background:#fff; color:var(--purple); }
+footer { text-align:center; padding:24px; opacity:.75; font-size:.9rem; }
+
+@media (max-width:820px) { .hero { grid-template-columns:1fr; text-align:center; } .hero p { margin-inline:auto; } .btns { justify-content:center; } nav ul { display:none; } .sun { max-width:300px; } }
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation:none !important; transition:none !important; } }
 </style>
 </head>
-<body class="blue-theme">
-<header class="top-bar">
-<img src="data:image/jpeg;base64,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" alt="Reedman27 logo" class="logo"/>
-<h1>Reedman27</h1>
+<body>
+<div class="sky"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<nav>
+  <a class="brand" href="#"><img src="pfp.png" alt="">Reedman27</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#links">Links</a></li></ul>
+</nav>
+
+<header class="hero">
+  <div>
+    <div class="pill"><i class="fa-solid fa-circle"></i> Self-hosting from home</div>
+    <h1>Hey, I'm<br><span>Reedman27</span></h1>
+    <p>I tinker with Linux and self-host my own stuff at home, from a Discord bot to a personal blog.</p>
+    <div class="btns">
+      <a class="btn solid" href="#projects"><i class="fa-solid fa-rocket"></i> See my projects</a>
+      <a class="btn glass" href="https://serverhat.tail973a97.ts.net:10000/"><i class="fa-solid fa-blog"></i> Read the blog</a>
+    </div>
+  </div>
+  <div class="sun"><div class="disc"></div><img src="pfp.png" alt="Reedman27's profile picture: a white fedora on a sunset gradient"></div>
 </header>
 
-<section class="welcome">
-<h2><strong>Welcome!</strong></h2>
+<section id="about">
+  <div class="label">About</div>
+  <h2>What I'm into</h2>
+  <div class="about">
+    <div class="stat"><i class="fa-brands fa-linux"></i><h3>Linux desktop</h3><p>Window Maker add-ons, dockapps and setup scripts.</p></div>
+    <div class="stat"><i class="fa-solid fa-server"></i><h3>Self-hosting</h3><p>My own Forgejo, blog and bot dashboard, all at home.</p></div>
+    <div class="stat"><i class="fa-brands fa-discord"></i><h3>Discord tools</h3><p>A moderation bot and a voice overlay.</p></div>
+    <div class="stat"><i class="fa-solid fa-gamepad"></i><h3>Games</h3><p>Arcade shooters, strategy and flight sims.</p></div>
+  </div>
 </section>
 
-<main class="content">
-<div class="section-card fade-in">
-<h2>Bio</h2>
-<p>Hey! I'm <strong>Reedman27</strong>. I tinker with Linux and self-host my own stuff at home, from a Discord bot to a personal blog.</p>
-</div>
+<section id="projects">
+  <div class="label">Projects</div>
+  <h2>Things I've built</h2>
+  <div class="projects">
+    <a class="card" href="https://serverhat.tail973a97.ts.net:8443/Reedman27/Reedmuhn-bot"><div class="ico"><i class="fa-brands fa-discord"></i></div><h3>Reedmuhn-bot</h3><p>A Discord moderation and community bot with a web dashboard.</p><div class="tags"><span>Python</span><span>Discord</span></div></a>
+    <a class="card" href="https://serverhat.tail973a97.ts.net:8443/Reedman27/reedbrowser"><div class="ico"><i class="fa-solid fa-globe"></i></div><h3>reedbrowser</h3><p>A quiet Linux browser that runs Firefox add-ons.</p><div class="tags"><span>GTK 4</span><span>WebKit</span></div></a>
+    <a class="card" href="https://serverhat.tail973a97.ts.net:8443/Reedman27/rustcord"><div class="ico"><i class="fa-brands fa-rust"></i></div><h3>rustcord</h3><p>A Linux-first Discord client in Rust. No Electron.</p><div class="tags"><span>Rust</span></div></a>
+    <a class="card" href="https://serverhat.tail973a97.ts.net:8443/Reedman27/dockapps-collection"><div class="ico"><i class="fa-solid fa-table-cells"></i></div><h3>dockapps-collection</h3><p>Small, themeable Window Maker dockapps.</p><div class="tags"><span>C</span><span>Xlib</span></div></a>
+    <a class="card" href="https://serverhat.tail973a97.ts.net:8443/Reedman27/linux-setup-scripts"><div class="ico"><i class="fa-solid fa-terminal"></i></div><h3>linux-setup-scripts</h3><p>From a fresh install to a usable workstation.</p><div class="tags"><span>Shell</span></div></a>
+    <a class="card" href="https://serverhat.tail973a97.ts.net:8443/Reedman27/skyframe"><div class="ico"><i class="fa-solid fa-plane"></i></div><h3>skyframe</h3><p>A 3D aircraft sandbox with 20 planes and weather.</p><div class="tags"><span>C++</span><span>raylib</span></div></a>
+  </div>
+</section>
 
-<div class="section-card fade-in">
-<h2>Projects</h2>
-<p>Check out some of my recent projects:</p>
-<ul>
-<li><a href="https://serverhat.tail973a97.ts.net:8443/Reedman27/Reedmuhn-bot" target="_blank" rel="noopener">Reedmuhn-bot</a> - A Discord bot.</li>
-<li><a href="https://serverhat.tail973a97.ts.net:8443/Reedman27/linux-setup-scripts" target="_blank" rel="noopener">linux-setup-scripts</a> - Scripts for setting up a fresh Linux install.</li>
-<li><a href="https://serverhat.tail973a97.ts.net:8443/Reedman27/dockapps-collection" target="_blank" rel="noopener">dockapps-collection</a> - A collection of Window Maker dockapps.</li>
-<li>And more, <strong>coming soon!&trade;</strong></li>
-</ul>
+<div class="cta" id="links">
+  <div class="label">Blog, Git and more</div>
+  <h2>Come say hi</h2>
+  <div class="btns" style="justify-content:center">
+    <a class="btn solid" href="https://serverhat.tail973a97.ts.net:10000/"><i class="fa-solid fa-blog"></i> Blog</a>
+    <a class="btn glass" href="https://serverhat.tail973a97.ts.net:8443/"><i class="fa-brands fa-git-alt"></i> Git</a>
+    <a class="btn glass" href="https://serverhat.tail973a97.ts.net/"><i class="fa-solid fa-gauge-high"></i> Bot dashboard</a>
+  </div>
+  <div class="social">
+    <a href="https://www.youtube.com/@Reed_OG" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+    <a href="https://www.twitch.tv/reedman27" aria-label="Twitch"><i class="fab fa-twitch" aria-hidden="true"></i></a>
+    <a href="https://discord.gg/RsqTa6gN7v" aria-label="Discord"><i class="fab fa-discord" aria-hidden="true"></i></a>
+    <a href="https://github.com/Reedman27" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+  </div>
 </div>
-
-<div class="section-card card-wide fade-in">
-<h2>Blog &amp; Git</h2>
-<p>Read my weeknotes, or browse the code.</p>
-<div class="button-row">
-<a class="button" href="https://serverhat.tail973a97.ts.net:10000/" target="_blank" rel="noopener"><i class="fa-solid fa-blog" aria-hidden="true"></i> Blog</a>
-<a class="button" href="https://serverhat.tail973a97.ts.net:8443/" target="_blank" rel="noopener"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</a>
-<a class="button" href="https://serverhat.tail973a97.ts.net/" target="_blank" rel="noopener"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Bot Dashboard</a>
-</div>
-</div>
-
-<div class="section-card card-wide fade-in">
-<h2>Links</h2>
-<ul class="social-icons">
-<li><a href="https://www.youtube.com/@Reed_OG" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a></li>
-<li><a href="https://www.twitch.tv/reedman27" target="_blank" rel="noopener" aria-label="Twitch" title="Twitch"><i class="fab fa-twitch" aria-hidden="true"></i></a></li>
-<li><a href="https://discord.gg/RsqTa6gN7v" target="_blank" rel="noopener" aria-label="Discord" title="Discord"><i class="fab fa-discord" aria-hidden="true"></i></a></li>
-<li><a href="https://github.com/Reedman27" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
-</ul>
-</div>
-</main>
-
-<footer class="site-credit">
-<!-- Credit: whaletech07 (https://whalete.ch/) -->
-Site based on the design by <a href="https://whalete.ch/" target="_blank" rel="noopener">whaletech07</a> (recolored)
-</footer>
-
-<script>
-function animateCards() {
-  const cards = document.querySelectorAll(".section-card");
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("fade-in");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-  cards.forEach(card => observer.observe(card));
-}
-document.addEventListener("DOMContentLoaded", animateCards);
-</script>
+<footer>© 2026 Reedman27</footer>
 </body>
 </html>

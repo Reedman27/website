@@ -1,6 +1,6 @@
 # Reedman27 Website
 
-**My personal landing page, packed into one self-contained HTML file.**
+**My personal landing page: one HTML file in my Sunset colours.**
 
 > Live at **https://reedman27.github.io/website/**. This project's home is
 > [Forgejo](https://serverhat.tail973a97.ts.net:8443/Reedman27/website). The
@@ -11,17 +11,19 @@
 
 ## About
 
-This site is based on the [Whale Tech website](https://git.nidus.me.uk/whaletech07/website)
-by **whaletech07** ([whalete.ch](https://whalete.ch/)). The upstream project spreads the site
-over several files (`index.html`, `style.css`, `script.js`, `assets/`, …). This version puts all of it into a
-single file, [`index.html`](index.html), and changes it:
+A single page in my Sunset colours (purple to pink to orange, the same as my profile picture): a hero with my
+fedora pfp on a striped retro sun, an About section, project cards, and links to my blog, Git server, bot dashboard
+and socials.
 
-- All CSS is inlined in one `<style>` block, so there's no separate stylesheet or script to serve
-- Blue colour theme (`.blue-theme`) instead of the original colours
-- My own content: Bio, Projects, Links, and Blog & Git cards
-- Responsive layout for screens under 760px wide
+- `index.html`: the whole page, with its CSS inlined in one `<style>` block and no JavaScript
+- `pfp.png` and `favicon.png`: my profile picture, at 512 px and 64 px
+- Works on phones (one column under 820px wide) and turns its animations off when the device asks for reduced motion
 
-External resources loaded at runtime: Google Fonts (Roboto) and Font Awesome 6.7.2 from cdnjs.
+External resources loaded at runtime: Google Fonts (Outfit) and Font Awesome 6.7.2 from cdnjs.
+
+Until December 2026 the site was a recoloured single-file version of the
+[Whale Tech website](https://git.nidus.me.uk/whaletech07/website) by **whaletech07** ([whalete.ch](https://whalete.ch/)).
+That version is still in this repo's history; the current page is a new design.
 
 ## Usage
 
@@ -35,7 +37,7 @@ Then go to `http://localhost:8000/`. The live copy is served by GitHub Pages fro
 
 ## Development & AI Assistance
 
-Repo setup and documentation were done with help from Claude Opus (Anthropic).
+The site design, repo setup and documentation were done with help from Claude Opus (Anthropic).
 I review and test every change before it's committed.
 
 ## Contributing
@@ -53,8 +55,5 @@ Live and maintained as my personal page.
 
 ## License and credits
 
-Original design and layout © 2025 Whale Tech (whaletech07), released under the
-[MIT License](https://git.nidus.me.uk/whaletech07/website/src/branch/main/LICENSE).
-The credit is also kept in the HTML comment, the `credit` meta tag and the page footer.
-
-Changes and single-file version © 2026 Reedman27, also under the MIT License. See [LICENSE](LICENSE).
+© 2026 Reedman27, under the [MIT License](LICENSE). The licence also keeps Whale Tech's 2025 copyright notice,
+because earlier versions of the site in this repo's history are based on their design.
